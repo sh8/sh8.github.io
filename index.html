@@ -1,1 +1,1132 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link href="https://fonts.googleapis.com/css?family=Noto+Sans+JP|Noto+Serif+JP&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"/><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0,maximum-scale=1,minimum-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Shun Iwase's Portfolio"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"><link rel="icon" href="/favicon.ico" type="image/x-icon"><title>Shun Iwase, Robotics Institute, Carnegie Mellon University</title><script async src="https://www.googletagmanager.com/gtag/js?id=G-1TXM4SVNXF"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-1TXM4SVNXF")</script><script defer="defer" src="/static/js/main.eaf7d612.js"></script><link href="/static/css/main.e37fc059.css" rel="stylesheet"></head><body><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shun Iwase</title>
+    <meta
+      name="description"
+      content="Shun Iwase is a co-founder building a robotics startup in stealth in the Bay Area. Formerly Research Scientist at Toyota Research Institute; Ph.D. in Robotics from Carnegie Mellon University."
+    />
+    <link rel="canonical" href="https://sh8.io/" />
+
+    <!-- Technical Monogram Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%23111316'/%3E%3Crect x='5' y='5' width='54' height='54' rx='2' fill='none' stroke='%23d9411e' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='26' font-weight='600' fill='%23f3f4f6'%3ESI%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sh8.io/" />
+    <meta property="og:site_name" content="Shun Iwase" />
+    <meta property="og:title" content="Shun Iwase" />
+    <meta
+      property="og:description"
+      content="Co-founder building a robotics startup in stealth in the Bay Area. Ph.D. in Robotics from CMU, former Research Scientist at Toyota Research Institute."
+    />
+    <meta property="og:image" content="https://sh8.io/assets/web/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Shun Iwase, robotics co-founder and CMU Robotics Ph.D."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@s1wase" />
+    <meta name="twitter:creator" content="@s1wase" />
+    <meta name="twitter:title" content="Shun Iwase" />
+    <meta
+      name="twitter:description"
+      content="Co-founder building a robotics startup in stealth in the Bay Area. Ph.D. in Robotics from CMU, former Research Scientist at Toyota Research Institute."
+    />
+    <meta name="twitter:image" content="https://sh8.io/assets/web/og-card.png" />
+
+    <!-- Typography: Space Grotesk + Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/engineering.css?v=7" />
+    <link rel="stylesheet" href="./css/projects.css?v=7" />
+
+    <!-- Structured Data (Stealth-Safe Person Schema) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shun Iwase",
+        "url": "https://sh8.io/",
+        "image": "https://sh8.io/assets/web/profile.jpg",
+        "jobTitle": "Co-founder (Stealth Robotics Startup)",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" },
+          { "@type": "CollegeOrUniversity", "name": "Tokyo Institute of Technology" }
+        ],
+        "sameAs": [
+          "https://x.com/s1wase",
+          "https://github.com/sh8",
+          "https://scholar.google.com/citations?user=XP3hIDUAAAAJ&hl=en",
+          "https://www.linkedin.com/in/shun-iwase-03139a151/"
+        ]
+      }
+    </script>
+  </head>
+
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Primary Precision Engineering Portfolio View -->
+    <div id="portfolio-view">
+      <!-- Top Architectural Strip -->
+      <header class="spec-header">
+        <div class="sheet-wrap">
+          <div class="header-bar reg-frame">
+            <a class="brand-mark" href="#top">
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span>SHUN IWASE</span>
+            </a>
+
+            <nav class="spec-nav" aria-label="Primary navigation">
+              <a class="spec-nav-link" href="#research">RESEARCH</a>
+              <span class="nav-sep" aria-hidden="true">·</span>
+              <a class="spec-nav-link" href="#publications">PUBLICATIONS</a>
+              <span class="nav-sep" aria-hidden="true">·</span>
+              <a class="spec-nav-link" href="#background">BACKGROUND</a>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main id="main">
+        <!-- Hero -->
+        <section class="hero-section" aria-label="Profile overview">
+          <div class="sheet-wrap">
+            <div class="spec-sheet reg-frame">
+              <div class="hero-grid">
+                <div class="hero-primary">
+                  <h1 class="hero-name">Shun Iwase</h1>
+                  <div class="hero-bio">
+                    <p>
+                      Building a robotics startup in stealth in the Bay Area.
+                      Formerly a Research Scientist at Toyota Research
+                      Institute, I earned my Ph.D. in Robotics from Carnegie
+                      Mellon University (2025), advised by Kris Kitani.
+                    </p>
+                    <p>
+                      Earlier, I conducted research at Apple and Meta Reality
+                      Labs, after graduating as Valedictorian in Computer
+                      Science at Tokyo Institute of Technology.
+                    </p>
+                  </div>
+
+                  <div class="hero-focus">
+                    <span class="hero-focus-label">FOCUS</span>
+                    <p class="hero-focus-text">
+                      3D geometric perception, multimodal robot policies, and
+                      real-world dexterous manipulation.
+                    </p>
+                  </div>
+
+                  <nav class="hero-links" aria-label="External profiles">
+                    <a
+                      class="spec-link spec-link--primary"
+                      href="https://x.com/s1wase"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >X</a
+                    >
+                    <span class="kv-dot" aria-hidden="true">·</span>
+                    <a
+                      class="spec-link spec-link--primary"
+                      href="https://github.com/sh8"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                    <span class="kv-dot" aria-hidden="true">·</span>
+                    <a
+                      class="spec-link spec-link--primary"
+                      href="https://scholar.google.com/citations?user=XP3hIDUAAAAJ&hl=en"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Google Scholar</a
+                    >
+                    <span class="kv-dot" aria-hidden="true">·</span>
+                    <a
+                      class="spec-link spec-link--primary"
+                      href="https://www.linkedin.com/in/shun-iwase-03139a151/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >LinkedIn</a
+                    >
+                  </nav>
+                </div>
+
+                <figure class="portrait-col">
+                  <div class="portrait-frame">
+                    <span class="tick tick--tl" aria-hidden="true"></span>
+                    <span class="tick tick--tr" aria-hidden="true"></span>
+                    <span class="tick tick--bl" aria-hidden="true"></span>
+                    <span class="tick tick--br" aria-hidden="true"></span>
+                    <picture>
+                      <source srcset="./assets/web/profile.webp?v=7" type="image/webp" />
+                      <img
+                        class="portrait-img"
+                        src="./assets/web/profile.jpg?v=7"
+                        alt="Portrait of Shun Iwase"
+                        width="212"
+                        height="212"
+                        decoding="async"
+                        fetchpriority="high"
+                      />
+                    </picture>
+                  </div>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 01: Selected Research Projects -->
+        <section
+          id="research"
+          class="sheet-section"
+          aria-labelledby="research-heading"
+        >
+          <div class="sheet-wrap">
+            <div class="section-bar">
+              <div class="section-heading-group">
+                <span class="section-num">01</span>
+                <h2 id="research-heading" class="section-title">
+                  Selected Research Projects
+                </h2>
+              </div>
+              <a class="section-action" href="#publications" data-expand-publications>FULL INDEX [14] ↓</a>
+            </div>
+
+            <div class="systems-grid">
+              <!-- 01: UniFlow -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/uniflow-demo.mp4"
+                  data-inspect-poster="./assets/web/uniflow-demo-poster.webp"
+                  data-inspect-title="UniFlow: A Unified Multi-Modal Policy for Robot Manipulation"
+                  data-inspect-spec="CORL 2026 · 2D+3D DIFFUSION POLICY"
+                  data-inspect-caption="Autonomous real-world bimanual YAM manipulation across four tasks (Plate Handoff, Cup Stacking, Plate Placement, Spoon Sort) from one multi-task UniFlow policy."
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/uniflow-demo-poster.webp"
+                    data-src="./assets/web/uniflow-demo.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="UniFlow multi-task bimanual YAM robot performing four real-world manipulation tasks"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play UniFlow demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect UniFlow demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">CORL 2026</span>
+                  <span class="spec-item spec-item--metric">2D+3D DIFFUSION POLICY</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    UniFlow: A Unified Multi-Modal Policy for Robot Manipulation
+                  </h3>
+                  <p class="sys-authors">
+                    Ge Yan, <strong>Shun Iwase</strong>, Yuzhi Fan, Dieter Fox,
+                    Sergey Zakharov, Katherine Liu
+                  </p>
+                  <p class="sys-desc">
+                    Represents 3D observations as image-shaped pointmaps so
+                    pretrained 2D vision backbones encode both RGB and geometry
+                    symmetrically inside a unified diffusion transformer,
+                    outperforming π0.5 across bimanual simulation and real-world
+                    YAM tasks without robot-data pretraining.
+                  </p>
+                  <div class="sys-actions">
+                    <a
+                      class="action-link action-link--primary"
+                      href="https://geyan21.github.io/UniFlow/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://openreview.net/pdf?id=o03EddNo6r"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PAPER</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://github.com/geyan21/UniFlow"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >CODE</a
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 02: VLA Foundry -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/vla-foundry-demo.mp4"
+                  data-inspect-poster="./assets/web/vla-foundry-demo-poster.webp"
+                  data-inspect-title="VLA Foundry: A Unified Framework for Training Vision-Language-Action Models"
+                  data-inspect-spec="ARXIV 2026 · UNIFIED VLA STACK"
+                  data-inspect-caption="Fleet-scale Vision-Language-Action policy rollouts trained with the unified VLA Foundry codebase."
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/vla-foundry-demo-poster.webp"
+                    data-src="./assets/web/vla-foundry-demo.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="VLA Foundry robot fleet policy rollout demonstration"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play VLA Foundry demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect VLA Foundry demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">ARXIV 2026</span>
+                  <span class="spec-item spec-item--metric">UNIFIED VLA STACK</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    VLA Foundry: A Unified Framework for Training
+                    Vision-Language-Action Models
+                  </h3>
+                  <p class="sys-authors">
+                    Jean Mercat, Sedrick Keh, Kushal Arora, Isabella Huang,
+                    Paarth Shah, Haruki Nishimura, <strong>Shun Iwase</strong>,
+                    Katherine Liu
+                  </p>
+                  <p class="sys-desc">
+                    Open-source framework unifying LLM, VLM, and
+                    Vision-Language-Action robot policy training under one
+                    scalable codebase.
+                  </p>
+                  <div class="sys-actions">
+                    <a
+                      class="action-link action-link--primary"
+                      href="https://tri-ml.github.io/vla_foundry/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://arxiv.org/abs/2604.19728"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PAPER</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://github.com/TRI-ML/vla_foundry"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >CODE</a
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 03: RAIDEN -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/raiden-demo.mp4"
+                  data-inspect-poster="./assets/web/raiden-demo-poster.webp"
+                  data-inspect-title="RAIDEN: A Toolkit for Policy Learning with YAM Bimanual Robot Arms"
+                  data-inspect-spec="TRI-ML 2026 · YAM BIMANUAL ARMS"
+                  data-inspect-caption="Low-cost YAM bimanual arm executing autonomous pick-and-place manipulation via the RAIDEN software stack."
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/raiden-demo-poster.webp"
+                    data-src="./assets/web/raiden-demo.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="RAIDEN YAM bimanual robot arm performing pick-and-place manipulation"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play RAIDEN demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect RAIDEN demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">TRI-ML 2026</span>
+                  <span class="spec-item spec-item--metric">YAM BIMANUAL ARMS</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    RAIDEN: A Toolkit for Policy Learning with YAM Bimanual
+                    Robot Arms
+                  </h3>
+                  <p class="sys-authors">
+                    <strong>Shun Iwase</strong>, Patrick Miller, Jonathan Yao,
+                    Krishna Murthy Jatavallabhula, Sergey Zakharov
+                  </p>
+                  <p class="sys-desc">
+                    Open-source hardware and software stack built from scratch for
+                    low-cost YAM bimanual arms, covering calibration,
+                    teleoperation, data collection, and policy training.
+                  </p>
+                  <div class="sys-actions">
+                    <a
+                      class="action-link action-link--primary"
+                      href="https://tri-ml.github.io/raiden/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://github.com/TRI-ML/raiden"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >CODE</a
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 04: Large Behavior Models -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/lbm-demo.mp4"
+                  data-inspect-poster="./assets/web/lbm-demo-poster.webp"
+                  data-inspect-title="A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulation"
+                  data-inspect-spec="SCIENCE ROBOTICS 2026 · BIMANUAL DEXTERITY"
+                  data-inspect-caption="Bimanual apple slicing rollout executed by a generalist Large Behavior Model on physical robot hardware."
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/lbm-demo-poster.webp"
+                    data-src="./assets/web/lbm-demo.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="Toyota Research Institute Large Behavior Model slicing an apple with two robot arms"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play Large Behavior Models demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect Large Behavior Models demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">SCIENCE ROBOTICS 2026</span>
+                  <span class="spec-item spec-item--metric">BIMANUAL DEXTERITY</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    A Careful Examination of Large Behavior Models for Multitask
+                    Dexterous Manipulation
+                  </h3>
+                  <p class="sys-authors">
+                    TRI LBM Team
+                  </p>
+                  <p class="sys-desc">
+                    Evaluates how scaling generalist bimanual policies across
+                    diverse real-world demonstrations improves multitask dexterous
+                    manipulation on physical robots.
+                  </p>
+                  <div class="sys-actions">
+                    <a
+                      class="action-link action-link--primary"
+                      href="https://toyotaresearchinstitute.github.io/lbm1/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://arxiv.org/abs/2507.05331"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PAPER</a
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 05: ZeroGrasp -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/zerograsp-real-robot.mp4"
+                  data-inspect-poster="./assets/web/zerograsp-real-robot-poster.webp"
+                  data-inspect-title="ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping"
+                  data-inspect-spec="CVPR 2025 · 11B GRASPS / 6-DOF"
+                  data-inspect-caption="Real-robot zero-shot grasping across cluttered, unseen tabletop objects from a single RGB-D observation."
+                  data-inspect-route="#/zerograsp"
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/zerograsp-real-robot-poster.webp"
+                    data-src="./assets/web/zerograsp-real-robot.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="ZeroGrasp real robot grasping cluttered unseen tabletop objects"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play ZeroGrasp demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect ZeroGrasp demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">CVPR 2025</span>
+                  <span class="spec-item spec-item--metric">11B GRASPS / 6-DOF</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic
+                    Grasping
+                  </h3>
+                  <p class="sys-authors">
+                    <strong>Shun Iwase</strong>, Muhammad Zubair Irshad,
+                    Katherine Liu, Vitor Guizilini, Robert Lee, Takuya Ikeda,
+                    Ayako Amma, Koichi Nishiwaki, Kris Kitani, Rareș Ambruș,
+                    Sergey Zakharov
+                  </p>
+                  <p class="sys-desc">
+                    Jointly reconstructs complete 3D object meshes and predicts
+                    dense 6-DoF grasps for unseen, occluded tabletop objects from
+                    a single RGB-D view in near real time.
+                  </p>
+                  <div class="sys-actions">
+                    <a class="action-link action-link--primary" href="#/zerograsp"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://arxiv.org/abs/2504.10857"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PAPER</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://github.com/sh8/ZeroGrasp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >CODE</a
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 06: RelightableHands -->
+              <article class="sys-card">
+                <div
+                  class="sys-stage sys-stage--video"
+                  data-inspect-type="video"
+                  data-inspect-src="./assets/web/relightable-hands-demo.mp4"
+                  data-inspect-poster="./assets/web/relightable-hands-demo-poster.webp"
+                  data-inspect-title="RelightableHands: Efficient Neural Relighting of Articulated Hand Models"
+                  data-inspect-spec="CVPR 2023 · 21MS NEURAL RELIGHTING"
+                  data-inspect-caption="Real-time articulated hand relighting across dynamic natural and indoor environment maps at 21ms per frame."
+                  data-inspect-route="#/relightable_hands"
+                >
+                  <video
+                    class="sys-video"
+                    poster="./assets/web/relightable-hands-demo-poster.webp"
+                    data-src="./assets/web/relightable-hands-demo.mp4"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="RelightableHands real-time neural relighting of articulated hands across environments"
+                  ></video>
+                  <div class="stage-controls">
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-video-toggle
+                      data-playing="false"
+                      aria-label="Play RelightableHands demo video"
+                    >
+                      PLAY
+                    </button>
+                    <button
+                      type="button"
+                      class="stage-btn"
+                      data-open-inspect
+                      aria-label="Inspect RelightableHands demo fullscreen"
+                    >
+                      INSPECT ⤢
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sys-specbar" aria-label="Technical specifications">
+                  <span class="spec-item spec-item--venue">CVPR 2023</span>
+                  <span class="spec-item spec-item--metric">21MS NEURAL RELIGHTING</span>
+                </div>
+
+                <div class="sys-body">
+                  <h3 class="sys-title">
+                    RelightableHands: Efficient Neural Relighting of Articulated
+                    Hand Models
+                  </h3>
+                  <p class="sys-authors">
+                    <strong>Shun Iwase</strong>, Shunsuke Saito, Tomas Simon,
+                    Stephen Lombardi, Timur Bagautdinov, Rohan Joshi, Fabian
+                    Prada, Takaaki Shiratori, Yaser Sheikh, Jason Saragih
+                  </p>
+                  <p class="sys-desc">
+                    Distills offline 30s neural hand relighting into real-time
+                    21ms inference under arbitrary lighting (1,400× speedup),
+                    released alongside Meta's Goliath dataset.
+                  </p>
+                  <div class="sys-actions">
+                    <a
+                      class="action-link action-link--primary"
+                      href="#/relightable_hands"
+                      >PROJECT</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://arxiv.org/abs/2302.04866"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >PAPER</a
+                    >
+                    <a
+                      class="action-link"
+                      href="https://github.com/facebookresearch/goliath"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >CODE</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 02: Full 14-Work Publications Technical Index -->
+        <section
+          id="publications"
+          class="sheet-section"
+          aria-labelledby="publications-heading"
+        >
+          <div class="sheet-wrap">
+            <div class="section-bar">
+              <div class="section-heading-group">
+                <span class="section-num">02</span>
+                <h2 id="publications-heading" class="section-title">
+                  Publications
+                </h2>
+              </div>
+              <a
+                class="section-action"
+                href="https://scholar.google.com/citations?user=XP3hIDUAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GOOGLE SCHOLAR ↗</a
+              >
+            </div>
+
+            <div class="index-sheet">
+              <div
+                class="filter-bar"
+                role="group"
+                aria-label="Filter publications"
+              >
+                <button
+                  type="button"
+                  class="filter-tab"
+                  data-pub-filter="all"
+                  aria-pressed="true"
+                >
+                  ALL [14]
+                </button>
+                <button
+                  type="button"
+                  class="filter-tab"
+                  data-pub-filter="robotics"
+                  aria-pressed="false"
+                >
+                  ROBOTICS [7]
+                </button>
+                <button
+                  type="button"
+                  class="filter-tab"
+                  data-pub-filter="vision"
+                  aria-pressed="false"
+                >
+                  3D VISION [7]
+                </button>
+              </div>
+
+              <div class="index-table-head" aria-hidden="true">
+                <span>NO.</span>
+                <span>YEAR</span>
+                <span>TITLE &amp; AUTHORS</span>
+                <span>VENUE</span>
+                <span class="col-right">ARTIFACTS</span>
+              </div>
+
+              <ol id="publications-list" class="index-table"></ol>
+
+              <div id="publications-toggle-wrap" class="index-toggle-bar" hidden>
+                <button
+                  id="publications-toggle"
+                  type="button"
+                  class="index-toggle-btn"
+                  aria-expanded="false"
+                  aria-controls="publications-list"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 03: Background (Experience, Education, Honors) -->
+        <section
+          id="background"
+          class="sheet-section"
+          aria-labelledby="background-heading"
+        >
+          <div class="sheet-wrap">
+            <div class="section-bar">
+              <div class="section-heading-group">
+                <span class="section-num">03</span>
+                <h2 id="background-heading" class="section-title">Background</h2>
+              </div>
+            </div>
+
+            <div class="history-stack">
+              <!-- Experience -->
+              <div class="history-block">
+                <div class="history-head">
+                  <h3 class="history-label">EXPERIENCE</h3>
+                </div>
+                <ol class="history-table">
+                  <li class="history-row">
+                    <span class="history-year">PRESENT</span>
+                    <div class="history-main">
+                      <span class="history-role">Co-founder</span>
+                      <span class="history-org">Stealth Robotics Startup, Bay Area</span>
+                    </div>
+                  </li>
+                  <li class="history-row">
+                    <span class="history-year">2025–2026</span>
+                    <div class="history-main">
+                      <span class="history-role">Research Scientist</span>
+                      <span class="history-org">Toyota Research Institute, Los Altos</span>
+                      <p class="history-note">
+                        <a
+                          class="inline-spec-link"
+                          href="https://toyotaresearchinstitute.github.io/lbm1/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          >Large Behavior Models</a
+                        >
+                        (Science Robotics),
+                        <a
+                          class="inline-spec-link"
+                          href="https://tri-ml.github.io/vla_foundry/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          >VLA Foundry</a
+                        >,
+                        <a
+                          class="inline-spec-link"
+                          href="https://tri-ml.github.io/raiden/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          >RAIDEN</a
+                        >, and
+                        <a
+                          class="inline-spec-link"
+                          href="https://geyan21.github.io/UniFlow/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          >UniFlow</a
+                        >.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="history-row">
+                    <span class="history-year">2025</span>
+                    <div class="history-main">
+                      <span class="history-role">Robotics Research Intern</span>
+                      <span class="history-org">Apple, Cupertino</span>
+                    </div>
+                  </li>
+                  <li class="history-row">
+                    <span class="history-year">2023–2025</span>
+                    <div class="history-main">
+                      <span class="history-role">Research Intern &amp; Contractor</span>
+                      <span class="history-org">Toyota Research Institute, Los Altos</span>
+                      <p class="history-note">
+                        <a class="inline-spec-link" href="#/zerograsp">ZeroGrasp</a>,
+                        <a class="inline-spec-link" href="#/oct_mae">OctMAE</a>,
+                        and
+                        <a
+                          class="inline-spec-link"
+                          href="https://steerable-scene-generation.github.io/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          >Steerable Scene Generation</a
+                        >.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="history-row">
+                    <span class="history-year">2022</span>
+                    <div class="history-main">
+                      <span class="history-role">Research Intern</span>
+                      <span class="history-org">Meta Reality Labs, Pittsburgh</span>
+                      <p class="history-note">
+                        Neural hand relighting (<a
+                          class="inline-spec-link"
+                          href="#/relightable_hands"
+                          >RelightableHands</a
+                        >, CVPR 2023).
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+
+              <!-- Education & Honors 2-column split on desktop -->
+              <div class="history-split">
+                <div class="history-block">
+                  <div class="history-head">
+                    <h3 class="history-label">EDUCATION</h3>
+                  </div>
+                  <ol class="history-table">
+                    <li class="history-row">
+                      <span class="history-year">2022–2025</span>
+                      <div class="history-main">
+                        <span class="history-role">Ph.D. in Robotics</span>
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org">Carnegie Mellon University</span>
+                        <p class="history-note">
+                          Advised by Kris Kitani<br />
+                          Thesis: Leveraging Geometric Priors for Robust Robotic
+                          Manipulation
+                          <span class="nowrap">(CMU-RI-TR-25-97)</span>
+                        </p>
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2020–2022</span>
+                      <div class="history-main">
+                        <span class="history-role">M.S. in Robotics</span>
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org">Carnegie Mellon University</span>
+                        <p class="history-note">Advised by Kris Kitani</p>
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2018–2020</span>
+                      <div class="history-main">
+                        <span class="history-role">M.E. in Computer Science</span>
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Tokyo Institute of Technology</span
+                        >
+                        <p class="history-note">
+                          Valedictorian, Master's in Computer Science<br />
+                          Advised by Rio Yokota<br />
+                          Visiting researcher, Carnegie Mellon University
+                          (2019–2020)
+                        </p>
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2014–2018</span>
+                      <div class="history-main">
+                        <span class="history-role"
+                          >B.E. in Electrical Engineering</span
+                        >
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Tokyo Institute of Technology</span
+                        >
+                        <p class="history-note">
+                          Exchange student, Georgia Institute of Technology
+                          (2017)
+                        </p>
+                      </div>
+                    </li>
+                  </ol>
+                </div>
+
+                <div class="history-block">
+                  <div class="history-head">
+                    <h3 class="history-label">HONORS</h3>
+                  </div>
+                  <ul class="history-table">
+                    <li class="history-row">
+                      <span class="history-year">2019–2022</span>
+                      <div class="history-main">
+                        <span class="history-role"
+                          >Graduate Research Fellowship</span
+                        >
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Yoshida Scholarship Foundation</span
+                        >
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2020</span>
+                      <div class="history-main">
+                        <span class="history-role"
+                          >Valedictorian, Master's in Computer Science</span
+                        >
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Tokyo Institute of Technology</span
+                        >
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2017</span>
+                      <div class="history-main">
+                        <span class="history-role">Grand Prize</span>
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Microsoft Imagine Cup Japan</span
+                        >
+                        <p class="history-note">
+                          Lead engineer on TITAMAS smart white cane
+                          <span class="nowrap"
+                            >(<a
+                              class="inline-spec-link"
+                              href="https://www.youtube.com/watch?v=IPwSHgdlTRA"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              >video ↗</a
+                            >)</span
+                          >
+                        </p>
+                      </div>
+                    </li>
+                    <li class="history-row">
+                      <span class="history-year">2017</span>
+                      <div class="history-main">
+                        <span class="history-role"
+                          >Award for Student Leadership (Top &lt;1%)</span
+                        >
+                        <span class="history-sep" aria-hidden="true">·</span>
+                        <span class="history-org"
+                          >Tokyo Institute of Technology</span
+                        >
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Precision Footer -->
+      <footer class="spec-footer">
+        <div class="sheet-wrap">
+          <div class="footer-bar reg-frame">
+            <div class="footer-links">
+              <a
+                class="spec-link"
+                href="https://x.com/s1wase"
+                target="_blank"
+                rel="noopener noreferrer"
+                >X</a
+              >
+              <span class="kv-dot" aria-hidden="true">·</span>
+              <a
+                class="spec-link"
+                href="https://github.com/sh8"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+              <span class="kv-dot" aria-hidden="true">·</span>
+              <a
+                class="spec-link"
+                href="https://scholar.google.com/citations?user=XP3hIDUAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Google Scholar</a
+              >
+              <span class="kv-dot" aria-hidden="true">·</span>
+              <a
+                class="spec-link"
+                href="https://www.linkedin.com/in/shun-iwase-03139a151/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </div>
+
+            <span class="footer-stamp">© 2026 SHUN IWASE</span>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Technical Inspection Lightbox (Click-to-Expand Demo / Diagram) -->
+      <div id="inspect-modal" class="modal-backdrop" hidden>
+        <div
+          class="modal-dialog modal-dialog--inspect"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="inspect-title"
+        >
+          <div class="modal-head">
+            <span id="inspect-spec" class="modal-code"></span>
+            <button
+              id="inspect-close"
+              class="modal-close"
+              type="button"
+              aria-label="Close media inspector"
+            >
+              CLOSE [ESC]
+            </button>
+          </div>
+
+          <div class="inspect-body">
+            <div id="inspect-stage" class="inspect-stage"></div>
+            <div class="inspect-meta">
+              <div>
+                <h2 id="inspect-title" class="inspect-title"></h2>
+                <p id="inspect-caption" class="inspect-caption"></p>
+              </div>
+              <div id="inspect-actions" class="inspect-actions"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Standalone Full Research Project View (#/zerograsp, #/oct_mae, #/relightable_hands, #/repose) -->
+    <div id="project-view" class="project-view" hidden></div>
+
+    <script type="module" src="./js/engineering.js?v=7"></script>
+  </body>
+</html>
