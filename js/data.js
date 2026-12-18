@@ -23,7 +23,7 @@ export const PUBLICATIONS = [
     category: "robotics",
     links: [
       { label: "project", url: "https://geyan21.github.io/UniFlow/" },
-      { label: "paper", url: "https://openreview.net/pdf?id=o03EddNo6r" },
+      { label: "paper", url: "https://geyan21.github.io/works/uniflow/paper.pdf" },
       { label: "code", url: "https://github.com/geyan21/UniFlow" },
     ],
   },
